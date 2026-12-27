@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Data per hour streamed",
+  "unit": "GB/hour",
+  "fields": [
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*3600/8/1000"
+ },
+ {
+  "name": "Monthly upload data",
+  "unit": "GB/month",
+  "fields": [
+   {
+    "label": "Hours streamed",
+    "default": 40.0
+   },
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b*3600/8/1000"
+ },
+ {
+  "name": "Upload speed needed",
+  "unit": "Mbps",
+  "fields": [
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 6.0
+   },
+   {
+    "label": "Headroom (%)",
+    "default": 40.0
+   }
+  ],
+  "expr": "a*(1+b/100)"
+ },
+ {
+  "name": "Recording storage",
+  "unit": "GB",
+  "fields": [
+   {
+    "label": "Hours recorded",
+    "default": 3.0
+   },
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*3600*b/8/1000"
+ },
+ {
+  "name": "Viewer bandwidth total",
+  "unit": "Gbps",
+  "fields": [
+   {
+    "label": "Concurrent viewers",
+    "default": 1200.0
+   },
+   {
+    "label": "Bitrate per viewer (Mbps)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b/1000"
+ },
+ {
+  "name": "Subscriber revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Subscribers",
+    "default": 850.0
+   },
+   {
+    "label": "Price (\u20ac)",
+    "default": 4.99
+   },
+   {
+    "label": "Creator share (%)",
+    "default": 70.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Subscriber lifetime value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Monthly revenue per sub (\u20ac)",
+    "default": 3.49
+   },
+   {
+    "label": "Monthly churn (%)",
+    "default": 8.0
+   }
+  ],
+  "expr": "a/(b/100)"
+ },
+ {
+  "name": "Watch hours per stream",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Average viewers",
+    "default": 320.0
+   },
+   {
+    "label": "Stream length (h)",
+    "default": 3.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Pixels per frame",
+  "unit": "megapixels",
+  "fields": [
+   {
+    "label": "Width (px)",
+    "default": 1920.0
+   },
+   {
+    "label": "Height (px)",
+    "default": 1080.0
+   }
+  ],
+  "expr": "a*b/1000000"
+ },
+ {
+  "name": "Buffer data for latency",
+  "unit": "MB",
+  "fields": [
+   {
+    "label": "Bitrate (Mbps)",
+    "default": 6.0
+   },
+   {
+    "label": "Buffer seconds",
+    "default": 8.0
+   }
+  ],
+  "expr": "a*b/8"
+ },
+ {
+  "name": "Cost per viewer-hour",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Monthly costs (\u20ac)",
+    "default": 140.0
+   },
+   {
+    "label": "Viewer-hours",
+    "default": 960.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Audience growth projection",
+  "unit": "viewers",
+  "fields": [
+   {
+    "label": "Average viewers now",
+    "default": 320.0
+   },
+   {
+    "label": "Monthly growth (%)",
+    "default": 8.0
+   },
+   {
+    "label": "Months",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*(1+b/100)**c"
+ }
+]
